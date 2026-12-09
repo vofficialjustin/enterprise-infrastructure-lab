@@ -64,11 +64,11 @@ Full design: Diagram in progress
 - [x] Install VMware Workstation Pro
 - [x] Create virtual networks for each segment
 - [x] Deploy pfSense and configure interfaces
-- [ ] Configure NAT for internet access
+- [x] Configure NAT for internet access
 - [ ] Configure inter-segment firewall rules
 
 ### Phase 2 — Active Directory and DNS
-- [ ] Deploy DC01 with static IPv4 addressing
+- [x] Deploy DC01 with static IPv4 addressing
 - [ ] Install AD DS and deploy the forest
 - [ ] Verify forward, SRV, and reverse DNS resolution
 
