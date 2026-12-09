@@ -63,7 +63,7 @@ Full design: Diagram in progress
 ### Phase 1 — Virtualization and Network Foundation
 - [x] Install VMware Workstation Pro
 - [x] Create virtual networks for each segment
-- [ ] Deploy pfSense and configure interfaces
+- [x] Deploy pfSense and configure interfaces
 - [ ] Configure NAT for internet access
 - [ ] Configure inter-segment firewall rules
 
